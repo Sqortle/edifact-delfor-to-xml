@@ -1,5 +1,7 @@
 # EDIFACT (DELFOR) to XML Converter
 
+> Written as a task during my internship. It was never used in production, and the repository contains no customer data.
+
 This Python script provides a robust object-oriented solution (`XMLConverter` class) for transforming raw **EDIFACT** messages, specifically those in the **DELFOR** (Delivery Forecast) standard, into a structured XML format. It utilizes the `xml.etree.ElementTree` library for efficient XML construction.
 
 ## Features
@@ -48,7 +50,7 @@ python3 delfor97a.py
 
 ### 3\. Output
 
-The script will generate a single XML file named **`delforoutput.xml`** in the same directory where you run the script. The output uses `ISO-8859-1` encoding.
+The script will generate a single XML file at **`/Documents/delforoutput.xml`**. Change the path on the last line of the script if that folder does not exist. The output uses `ISO-8859-1` encoding.
 
 -----
 
